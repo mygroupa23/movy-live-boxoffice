@@ -1,0 +1,36 @@
+name: Daily Live Box Office Auto-Updater
+
+on:
+  schedule:
+    # Runs automatically every day at 2:30 PM IST (09:00 UTC) and 10:30 PM IST (17:00 UTC)
+    - cron: '0 9,17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-boxoffice:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Daily Box Office Sync
+        env:
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          BRIGHTDATA_ZONE: ${{ secrets.BRIGHTDATA_ZONE }}
+        run: node update-boxoffice.mjs
+
+      - name: Commit & Push Updated daily-boxoffice.json
+        run: |
+          git config user.name "movy-bot"
+          git config user.email "bot@movy.cam"
+          git add daily-boxoffice.json
+          git diff --staged --quiet || git commit -m "Auto-update daily box office ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push
