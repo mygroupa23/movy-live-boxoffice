@@ -1,6 +1,6 @@
 {
-  "dateKey": "2026-12-16",
-  "updatedLabel": "16 Dec 2026 • 22:56 IST",
+  "dateKey": "2026-12-17",
+  "updatedLabel": "17 Dec 2026 • 15:06 IST",
   "totalTracked": 6,
   "movies": [
     {
@@ -20,7 +20,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -42,7 +42,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -64,7 +64,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -81,12 +81,12 @@
       "todayCr": 0,
       "prevCr": 0,
       "worldwideCr": 417.99,
-      "wwPrevCr": 0,
+      "wwPrevCr": 417.99,
       "budgetCr": 226.8,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Hit",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -108,7 +108,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -125,12 +125,12 @@
       "todayCr": 0,
       "prevCr": 0,
       "worldwideCr": 1.81,
-      "wwPrevCr": 0,
+      "wwPrevCr": 1.81,
       "budgetCr": 126,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
