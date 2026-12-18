@@ -1,7 +1,7 @@
 {
-  "dateKey": "2026-12-17",
-  "updatedLabel": "17 Dec 2026 • 22:54 IST",
-  "totalTracked": 6,
+  "dateKey": "2026-12-18",
+  "updatedLabel": "18 Dec 2026 • 15:04 IST",
+  "totalTracked": 7,
   "movies": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -20,7 +20,29 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
+      "trendHint": "flat",
+      "sourceName": "Trade Reports",
+      "sourceUrl": ""
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "imdb": "tt21357150",
+      "refId": 1003596,
+      "type": "movie",
+      "indiaNetCr": 0,
+      "indiaGrossCr": 0,
+      "overseasCr": 0,
+      "todayCr": 0,
+      "prevCr": 0,
+      "worldwideCr": 1480.92,
+      "wwPrevCr": 0,
+      "budgetCr": 3360,
+      "dayLabel": "In Theatres Live",
+      "runStatus": "Running in Theatres",
+      "verdict": "Below Average",
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -42,7 +64,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -64,7 +86,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -86,7 +108,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Hit",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -108,7 +130,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -130,7 +152,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
