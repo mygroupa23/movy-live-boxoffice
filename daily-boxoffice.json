@@ -1,6 +1,6 @@
 {
-  "dateKey": "2026-12-18",
-  "updatedLabel": "18 Dec 2026 • 22:55 IST",
+  "dateKey": "2026-12-19",
+  "updatedLabel": "19 Dec 2026 • 14:56 IST",
   "totalTracked": 7,
   "movies": [
     {
@@ -20,7 +20,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -37,12 +37,12 @@
       "todayCr": 0,
       "prevCr": 0,
       "worldwideCr": 1480.92,
-      "wwPrevCr": 0,
+      "wwPrevCr": 1480.92,
       "budgetCr": 3360,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -58,14 +58,14 @@
       "overseasCr": 0,
       "todayCr": 0,
       "prevCr": 0,
-      "worldwideCr": 1070.19,
+      "worldwideCr": 1130.7,
       "wwPrevCr": 1070.19,
       "budgetCr": 58.8,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
-      "trendHint": "flat",
+      "livePending": true,
+      "trendHint": "up",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
     },
@@ -86,7 +86,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -108,7 +108,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Hit",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -130,7 +130,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -152,7 +152,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
