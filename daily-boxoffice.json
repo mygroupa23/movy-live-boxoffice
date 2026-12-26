@@ -1,6 +1,6 @@
 {
-  "dateKey": "2026-12-25",
-  "updatedLabel": "25 Dec 2026 • 22:58 IST",
+  "dateKey": "2026-12-26",
+  "updatedLabel": "26 Dec 2026 • 14:55 IST",
   "totalTracked": 7,
   "movies": [
     {
@@ -15,13 +15,13 @@
       "todayCr": 0,
       "prevCr": 0,
       "worldwideCr": 10525.53,
-      "wwPrevCr": 9840.1,
+      "wwPrevCr": 10525.53,
       "budgetCr": 3360,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
-      "trendHint": "up",
+      "livePending": true,
+      "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
     },
@@ -42,7 +42,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -59,13 +59,13 @@
       "todayCr": 0,
       "prevCr": 0,
       "worldwideCr": 2114.05,
-      "wwPrevCr": 1803.25,
+      "wwPrevCr": 2114.05,
       "budgetCr": 2100,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Steady Run",
-      "livePending": false,
-      "trendHint": "up",
+      "livePending": true,
+      "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
     },
@@ -86,7 +86,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "All-Time Blockbuster",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -108,7 +108,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Super Hit",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -125,12 +125,12 @@
       "todayCr": 0,
       "prevCr": 0,
       "worldwideCr": 58.49,
-      "wwPrevCr": 0,
+      "wwPrevCr": 58.49,
       "budgetCr": 394.8,
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
@@ -152,7 +152,7 @@
       "dayLabel": "In Theatres Live",
       "runStatus": "Running in Theatres",
       "verdict": "Below Average",
-      "livePending": false,
+      "livePending": true,
       "trendHint": "flat",
       "sourceName": "Trade Reports",
       "sourceUrl": ""
